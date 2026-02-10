@@ -1,0 +1,9 @@
+[package]
+name = "isaac_clone"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+macroquad = "0.3"
+rand = "0.8"
+lazy_static = "1.4"
